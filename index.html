@@ -36,6 +36,11 @@ h2{font-size:32px;margin:0 0 18px}
 .contact{text-align:center;background:var(--ink);color:#fff}
 .contact p{font-family:Arial,sans-serif;color:#cfd8dc}
 .contact .btn{background:var(--accent)}
+.formcard{max-width:640px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px}
+.formcard label{display:block;font-family:Arial,sans-serif;font-size:14px;color:var(--muted);margin:0 0 6px}
+.formcard input,.formcard textarea{width:100%;font-family:Arial,sans-serif;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:6px;margin:0 0 16px;background:#fff;color:var(--ink)}
+.formcard button{width:100%;font-family:Arial,sans-serif;background:var(--accent);color:#fff;border:0;padding:14px;border-radius:6px;font-size:17px;cursor:pointer}
+.formnote{font-family:Arial,sans-serif;color:var(--muted);font-size:13px;text-align:center;margin:12px 0 0}
 footer{background:#fff;border-top:1px solid var(--line);padding:36px 0 26px;font-family:Arial,sans-serif;color:var(--muted);font-size:15px}
 .foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
 .foot h3{color:var(--ink);font-size:16px;margin:0 0 10px}
@@ -105,6 +110,22 @@ footer{background:#fff;border-top:1px solid var(--line);padding:36px 0 26px;font
 <div class="card review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>Clean &amp; courteous.</p><div class="name">Lyn O.</div></div>
 <div class="card review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>Having been a property manager for 35 years and interacting with numerous contractors, I found Jason Garaway and his crew of professionals the best that I have ever used. Their attention to detail, cleanliness and making sure that we as customers were completely satisfied made the experience of painting the interior of my home a dream. Starting with a professional consultant in choosing colors and accents to the quality of the paint used, to the protection of carpet and furnishings.</p><div class="name">John DiStefano</div></div>
 <div class="card review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>Jason and his group just finished painting a tired old shed and now it looks like new! Thank you! Would highly recommend them!</p><div class="name">Mary Johnson</div></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2 style="text-align:center">Request a Free Estimate</h2>
+<div class="formcard">
+<label for="f-name">Name</label>
+<input id="f-name" type="text" placeholder="Your name">
+<label for="f-phone">Phone</label>
+<input id="f-phone" type="tel" placeholder="Your phone number">
+<label for="f-email">Email</label>
+<input id="f-email" type="email" placeholder="Your email">
+<label for="f-msg">How can we help?</label>
+<textarea id="f-msg" rows="4" placeholder="Tell us about your painting project"></textarea>
+<button type="button" onclick="alert('This is a preview. The form will work on the live site.')">Request My Free Estimate</button>
+<p class="formnote">Preview only. This form will work on the live site.</p>
 </div>
 </div></section>
 

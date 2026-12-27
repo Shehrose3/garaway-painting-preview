@@ -13,7 +13,10 @@ header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0
 .bar{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px;flex-wrap:wrap}
 .logo{font-size:24px;font-weight:bold;letter-spacing:.2px}.logo span{color:var(--accent)}
 .call{font-family:Arial,sans-serif;background:var(--ink);color:#fff;text-decoration:none;padding:10px 18px;border-radius:6px;font-size:15px}
-.hero{padding:56px 0 40px;text-align:center}
+.hero{padding:48px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.hero-left{text-align:left}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-left{text-align:center}.hero p{margin-left:auto;margin-right:auto}}
 .hero h1{font-size:44px;line-height:1.15;margin:0 0 12px}
 .hero p{font-family:Arial,sans-serif;color:var(--muted);font-size:18px;margin:0 auto 22px;max-width:640px}
 .badge{display:inline-block;font-family:Arial,sans-serif;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;margin-bottom:18px}
@@ -36,7 +39,7 @@ h2{font-size:32px;margin:0 0 18px}
 .contact{text-align:center;background:var(--ink);color:#fff}
 .contact p{font-family:Arial,sans-serif;color:#cfd8dc}
 .contact .btn{background:var(--accent)}
-.formcard{max-width:640px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px}
+.formcard{max-width:520px;margin:0 auto;width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px}
 .formcard label{display:block;font-family:Arial,sans-serif;font-size:14px;color:var(--muted);margin:0 0 6px}
 .formcard input,.formcard textarea{width:100%;font-family:Arial,sans-serif;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:6px;margin:0 0 16px;background:#fff;color:var(--ink)}
 .formcard button{width:100%;font-family:Arial,sans-serif;background:var(--accent);color:#fff;border:0;padding:14px;border-radius:6px;font-size:17px;cursor:pointer}
@@ -57,13 +60,30 @@ footer{background:#fff;border-top:1px solid var(--line);padding:36px 0 26px;font
 <a class="call" href="tel:+13212175609">Call (321) 217-5609</a>
 </div></header>
 
-<div class="hero wrap">
+<div class="hero wrap"><div class="hero-grid">
+<div class="hero-left">
 <div class="badge">Family-owned &middot; A+ BBB Rating &middot; The Villages, FL</div>
 <h1>Garaway Painting in The Villages, FL</h1>
 <p>Interior painting, exterior painting and waterproofing. Free estimates.</p>
-<a class="btn" href="tel:+13212175609">Call for a Free Estimate</a>
-<img src="images/hero.jpg" alt="Garaway Painting van in front of a painted home in The Villages, FL" style="width:100%;max-height:480px;object-fit:cover;border-radius:12px;margin-top:28px">
+<a class="btn" href="tel:+13212175609">Call Now For Free Estimate</a>
+<img src="images/hero.jpg" alt="Garaway Painting van in front of a painted home in The Villages, FL" style="width:100%;max-height:420px;object-fit:cover;border-radius:12px;margin-top:28px">
 </div>
+<div class="formcard">
+<h2 style="font-size:26px;margin:0 0 18px;text-align:center">Free Instant Estimate</h2>
+<label for="f-name">Name*</label>
+<input id="f-name" type="text" placeholder="Your name">
+<label for="f-phone">Phone*</label>
+<input id="f-phone" type="tel" placeholder="Your phone number">
+<label for="f-email">Email*</label>
+<input id="f-email" type="email" placeholder="Your email">
+<label for="f-zip">Zip Code*</label>
+<input id="f-zip" type="text" placeholder="Your zip code">
+<label for="f-msg">Message</label>
+<textarea id="f-msg" rows="3" placeholder="Tell us about your painting project"></textarea>
+<button type="button" onclick="alert('This is a preview. The form will work on the live site.')">Free Quote</button>
+<p class="formnote">Preview only. This form will work on the live site.</p>
+</div>
+</div></div>
 
 <section class="story"><div class="wrap">
 <h2>Our Story — Garaway Painting</h2>
@@ -110,22 +130,6 @@ footer{background:#fff;border-top:1px solid var(--line);padding:36px 0 26px;font
 <div class="card review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>Garaway painting is the best! Professional, polite, punctual and respectful of property. They don't cut corners and they go above and beyond what you expect them to do. They explain everything they're going to do and keep you informed of the timeline. I had them paint the exterior of my house and I could not be happier with the outcome. I can't say enough about this great company, thanks for a job well done.</p><div class="name">Lyn O.</div></div>
 <div class="card review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>Having been a property manager for 35 years and interacting with numerous contractors, I found Jason Garaway and his crew of professionals the best that I have ever used. Their attention to detail, cleanliness and making sure that we as customers were completely satisfied made the experience of painting the interior of my home a dream. Starting with a professional consultant in choosing colors and accents to the quality of the paint used, to the protection of carpet and furnishings.</p><div class="name">John DiStefano</div></div>
 <div class="card review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>Jason and his group just finished painting a tired old shed and now it looks like new! Thank you! Would highly recommend them!</p><div class="name">Mary Johnson</div></div>
-</div>
-</div></section>
-
-<section style="padding-top:0"><div class="wrap">
-<h2 style="text-align:center">Request a Free Estimate</h2>
-<div class="formcard">
-<label for="f-name">Name</label>
-<input id="f-name" type="text" placeholder="Your name">
-<label for="f-phone">Phone</label>
-<input id="f-phone" type="tel" placeholder="Your phone number">
-<label for="f-email">Email</label>
-<input id="f-email" type="email" placeholder="Your email">
-<label for="f-msg">How can we help?</label>
-<textarea id="f-msg" rows="4" placeholder="Tell us about your painting project"></textarea>
-<button type="button" onclick="alert('This is a preview. The form will work on the live site.')">Request My Free Estimate</button>
-<p class="formnote">Preview only. This form will work on the live site.</p>
 </div>
 </div></section>
 

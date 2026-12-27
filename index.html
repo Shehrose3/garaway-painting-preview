@@ -9,9 +9,11 @@
 :root{--ink:#1c2b33;--muted:#5a6b72;--accent:#b7791f;--bg:#faf8f4;--card:#fff;--line:#e7e0d2}
 *{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.6}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header{background:#e67e22;position:sticky;top:0;z-index:10}
+nav{font-family:Arial,sans-serif;display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-size:15px}
 .bar{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px;flex-wrap:wrap}
-.logo{font-size:24px;font-weight:bold;letter-spacing:.2px}.logo span{color:var(--accent)}
+.logo{font-size:24px;font-weight:bold;letter-spacing:.2px;color:#fff}.logo span{color:#fff}
 .call{font-family:Arial,sans-serif;background:var(--ink);color:#fff;text-decoration:none;padding:10px 18px;border-radius:6px;font-size:15px}
 .hero{padding:48px 0 40px}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
@@ -44,20 +46,21 @@ h2{font-size:32px;margin:0 0 18px}
 .formcard input,.formcard textarea{width:100%;font-family:Arial,sans-serif;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:6px;margin:0 0 16px;background:#fff;color:var(--ink)}
 .formcard button{width:100%;font-family:Arial,sans-serif;background:var(--accent);color:#fff;border:0;padding:14px;border-radius:6px;font-size:17px;cursor:pointer}
 .formnote{font-family:Arial,sans-serif;color:var(--muted);font-size:13px;text-align:center;margin:12px 0 0}
-footer{background:#fff;border-top:1px solid var(--line);padding:36px 0 26px;font-family:Arial,sans-serif;color:var(--muted);font-size:15px}
+footer{background:#e67e22;padding:36px 0 26px;font-family:Arial,sans-serif;color:#fff;font-size:15px}
 .foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
-.foot h3{color:var(--ink);font-size:16px;margin:0 0 10px}
-.foot a{color:var(--muted);text-decoration:none;display:block;margin:0 0 6px}
-.foot a:hover{color:var(--ink)}
+.foot h3{color:#fff;font-size:16px;margin:0 0 10px}
+.foot a{color:#fff;text-decoration:none;display:block;margin:0 0 6px}
+.foot a:hover{text-decoration:underline}
 .foot p{margin:0 0 6px}
-.copy{text-align:center;margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:14px}
+.copy{text-align:center;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.4);font-size:14px}
 @media(max-width:640px){.hero h1{font-size:32px}.hero{padding:36px 0 28px}section{padding:32px 0}}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
 <div class="logo">Garaway <span>Painting</span></div>
-<a class="call" href="tel:+13212175609">Call (321) 217-5609</a>
+<nav><a href="#">Home</a><a href="#services">Services</a><a href="#story">About</a><a href="#work">Our Process</a><a href="#work">Our Work</a><a href="#contact">Contact</a></nav>
+<a class="call" href="tel:+13212175609">(321) 217-5609</a>
 </div></header>
 
 <div class="hero wrap"><div class="hero-grid">
@@ -85,7 +88,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:36px 0 26px;font
 </div>
 </div></div>
 
-<section class="story"><div class="wrap">
+<section class="story" id="story"><div class="wrap">
 <h2>Our Story — Garaway Painting</h2>
 <p>I started Garaway Painting in 2014 with $2,000 in my bank account, a handful of painting supplies and a willingness to work hard.</p>
 <p>I built this company one customer and one job at a time, reinvesting what I earned back into the business.</p>
@@ -105,7 +108,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:36px 0 26px;font
 <p style="font-family:Arial,sans-serif;color:var(--muted)">Free estimates, with Donna's Home Color Design Consultation. Donna's Home Color Designs: <a href="tel:+13528575300" style="color:var(--muted)">352-857-5300</a>.</p>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap">
+<section style="padding-top:0" id="work"><div class="wrap">
 <h2>Our Work</h2>
 <div class="gallery">
 <img src="images/team.jpg" alt="Garaway Painting team painting a home exterior">
@@ -133,7 +136,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:36px 0 26px;font
 </div>
 </div></section>
 
-<section class="contact"><div class="wrap">
+<section class="contact" id="contact"><div class="wrap">
 <h2>Need a Painter in The Villages, FL?</h2>
 <p>Serving The Villages and surrounding communities.</p>
 <a class="btn" href="tel:+13212175609">Call (321) 217-5609</a>
@@ -143,7 +146,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:36px 0 26px;font
 <div class="foot">
 <div>
 <h3>Garaway Painting</h3>
-<p>Serving The Villages and Surrounding Communities.</p>
+<p>Located in The Villages, FL, Garaway Painting is your go-to expert for a comprehensive range of painting services.</p><p>Serving The Villages and Surrounding Communities.</p>
 </div>
 <div>
 <h3>Quick Links</h3>
